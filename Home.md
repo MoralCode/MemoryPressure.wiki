@@ -4,4 +4,4 @@ This wiki is intended to be a more complete documentation of how KSysGuard works
 
 If anyone would like to turn this into a proper webpage or incorporate it into the Documentation linked above, feel free to do so! 
 
-Because parts of this wiki are copied verbatim from the inked Documentation, it is licensed under the [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
+Because parts of this wiki are copied and modified from the linked Documentation, it is licensed under the [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
