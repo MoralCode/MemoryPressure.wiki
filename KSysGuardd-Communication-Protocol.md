@@ -26,7 +26,12 @@ This command returns a list of available sensors, one per line, in the following
 
     [sensor name] [sensor data type]
 
-Tab characters (`\t`) are used as the delimiter between values. for more information on data types, see the [Sensor Data Types](https://github.com/MoralCode/MemoryPressure/wiki/Sensor-Data-Types) page.
+Tab characters (`\t`) may be used as the delimiter between values, although the examples provided in the [original documentation](https://techbase.kde.org/Development/Tutorials/Sensors) also indicate that `.` characters can also be used as seen below:
+
+    ksysguardd> monitors
+    random.integer
+
+For more information on data types, see the [Sensor Data Types](https://github.com/MoralCode/MemoryPressure/wiki/Sensor-Data-Types) page.
 
 ### `<sensor name>` (Get command)
 
@@ -38,4 +43,9 @@ Returns metadata information for a particular sensor in the following order:
 
     [sensor name] [minimum value] [maximum value] [units]
 
-Tab characters (`\t`) are also used here to separate values and a newline should follow after the last piece of information. Some parts of this command, such as the units, and  minimum and maximum value appear to be optional. Not all uses of these minimums and maximums are known, but it appears as though they are used to set the initial Y axis scaling of the graphs in KSysGuard
+Tab characters (`\t`) can also be used here to separate values and a newline should follow after the last piece of information, however the examples provided in the [original documentation](https://techbase.kde.org/Development/Tutorials/Sensors) also indicate that `.` characters can also be used as seen below:
+
+    ksysguardd> random?
+    Random Value.0.100
+
+Some parts of this command, such as the units, and  minimum and maximum value appear to be optional. Not all uses of these minimums and maximums are known, but it appears as though they are used to set the initial Y axis scaling of the graphs in KSysGuard
